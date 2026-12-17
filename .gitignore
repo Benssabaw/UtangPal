@@ -1,0 +1,5 @@
+data/*.db*
+data/secret.key
+config.ini
+.venv/
+__pycache__/
